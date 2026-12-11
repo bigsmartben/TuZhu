@@ -9,14 +9,14 @@
 [构建和使用 macOS 14+ 实验版](macos/README.md) · 支持 Apple 芯片和 Intel
 
 [![Release 1.1.0](https://img.shields.io/badge/release-v1.1.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.1.0)
-[![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/download/v1.1.0/ImgLabel.exe)
+[![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/latest)
 [![发布附件总下载次数](https://img.shields.io/github/downloads/bigsmartben/TuZhu/total?label=%E5%8F%91%E5%B8%83%E9%99%84%E4%BB%B6%E4%B8%8B%E8%BD%BD)](https://github.com/bigsmartben/TuZhu/releases)
 [![Windows build](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml)
 [![Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-45566d)](LICENSE)
 
 **框好，发给 AI：「如图修改。」** 这几个按钮照哪个改，那个按钮移到哪，直接在图上框出来。同一项修改共用一个编号，不用再解释「这个」指哪个。
 
-[**下载 Windows x64 版**](https://github.com/bigsmartben/TuZhu/releases/download/v1.1.0/ImgLabel.exe) · 免安装 · 离线使用
+[**下载 Windows x64 版**](https://github.com/bigsmartben/TuZhu/releases/latest) · 免安装 · 离线使用
 
 ![以第一个配置按钮为参照修改另外两个，移动查看审计日志按钮，删除旧版规则编辑器入口](assets/demo.gif)
 
@@ -38,7 +38,7 @@
 
 ## 就拿眼前的页面试试
 
-1. 把 `ImgLabel.exe` 放在固定目录，双击后在系统托盘找到图注。首次运行默认开启「登录时自动启动」，可在托盘右键菜单中关闭。
+1. 把 `tuzhu.exe` 放在固定目录，双击后在系统托盘找到图注。首次运行默认开启「登录时自动启动」，可在托盘右键菜单中关闭。
 2. 按 **Ctrl + Alt + X** 冻结画面，拖出选区。如果快捷键被占用，可从托盘选择「立即截图」或「快捷键设置」。
 3. 标完点「完成」，在 Codex 或其他支持图片的应用里按 **Ctrl + V**。点「撤销」退一步，按 **Esc** 放弃整次截图。
 

@@ -9,14 +9,14 @@ English · [简体中文](README.zh-CN.md)
 [Build and use the experimental macOS 14+ app](macos/README.md) · Apple silicon and Intel
 
 [![Release 1.1.0](https://img.shields.io/badge/release-v1.1.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.1.0)
-[![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/download/v1.1.0/ImgLabel.exe)
+[![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/latest)
 [![Total release asset downloads](https://img.shields.io/github/downloads/bigsmartben/TuZhu/total?label=release%20asset%20downloads)](https://github.com/bigsmartben/TuZhu/releases)
 [![Windows build](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml)
 [![Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-45566d)](LICENSE)
 
 **Mark it up. Tell your AI: “Make these changes.”** Box the buttons that should match and the one to copy. For a move, box the button and its destination. The boxes for each change share a number, so you never have to explain which one you mean.
 
-[**Download for Windows x64**](https://github.com/bigsmartben/TuZhu/releases/download/v1.1.0/ImgLabel.exe) · No installer · Works offline
+[**Download for Windows x64**](https://github.com/bigsmartben/TuZhu/releases/latest) · No installer · Works offline
 
 ![Match two Configure buttons to the first, move View audit log, and remove Legacy rules editor](assets/demo-en.gif)
 
@@ -38,7 +38,7 @@ Paste the image into a chat that accepts screenshots, such as Codex, Cursor or C
 
 ## Try it on the screen in front of you
 
-1. Put `ImgLabel.exe` somewhere permanent and run it. Look for TuZhu in the system tray. **Start at sign-in** is enabled on first run. Right-click the tray icon to turn it off.
+1. Put `tuzhu.exe` somewhere permanent and run it. Look for TuZhu in the system tray. **Start at sign-in** is enabled on first run. Right-click the tray icon to turn it off.
 2. Press **Ctrl + Alt + X** and drag to select a region. If the shortcut is taken, choose **Capture now** or **Hotkey settings** from the tray.
 3. Annotate, click **Finish**, then press **Ctrl + V** in Codex or another app that accepts images. **Undo** steps back once. **Esc** discards the entire capture.
 

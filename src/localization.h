@@ -123,7 +123,7 @@ inline constexpr LocalizedText MissingNote{
 inline constexpr LocalizedText MissingNoteEnglishLabel{
     L"双击新增区域的标签，说明增加什么，或撤销。", MissingNote.english};
 inline constexpr LocalizedText SelectMismatch{
-    L"框选与设计不符的区域。", L"Draw a box around the area that differs from the design."};
+    L"框选与设计不符的区域，可填写备注。", L"Draw a box around the mismatch and optionally add a note."};
 inline constexpr LocalizedText SelectReference{
     L"先框选参照对象。", L"First, draw a box around the reference item."};
 inline constexpr LocalizedText SelectModifyTarget{

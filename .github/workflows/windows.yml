@@ -32,7 +32,7 @@ jobs:
           $dist = Join-Path $PWD 'dist'
           $release = Get-ChildItem -LiteralPath $dist -Filter 'TuZhu-*-win-x64.zip' -File
           if (@($release).Count -ne 1) { throw 'Expected one Windows release ZIP.' }
-          $downloads = @('ImgLabel.exe', 'ImgLabel-source.zip', $release.Name)
+          $downloads = @('tuzhu.exe', 'ImgLabel-source.zip', $release.Name)
           foreach ($line in Get-Content -LiteralPath dist/SHA256SUMS.txt) {
             $expected, $file = $line -split '  ', 2
             if ($file -cnotin $downloads) { throw "Unexpected checksum entry for $file" }
@@ -76,7 +76,7 @@ jobs:
         with:
           name: TuZhu-win-x64
           path: |
-            dist/ImgLabel.exe
+            dist/tuzhu.exe
             dist/ImgLabel-source.zip
             dist/TuZhu-*-win-x64.zip
             dist/SHA256SUMS.txt

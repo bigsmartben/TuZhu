@@ -1,13 +1,13 @@
 # 图注现场验收
 
-在 Windows 10 1703 或更高版本 x64、Windows 11 x64 的实体设备上分别运行。使用登录桌面上的 64 位 Windows PowerShell 5.1 和发行版 `ImgLabel.exe`。双屏场景使用扩展桌面，把一个与主屏缩放比例不同的副屏排在主屏左侧。
+在 Windows 10 1703 或更高版本 x64、Windows 11 x64 的实体设备上分别运行。使用登录桌面上的 64 位 Windows PowerShell 5.1 和发行版 `tuzhu.exe`。双屏场景使用扩展桌面，把一个与主屏缩放比例不同的副屏排在主屏左侧。
 
 ## 环境快照
 
 请在源码仓库或解压后的源码包根目录运行。先构建程序，或将下方 EXE 路径替换为发行版的实际路径。
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\ImgLabel.exe -OutputDirectory .\evidence\onsite-results
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\tuzhu.exe -OutputDirectory .\evidence\onsite-results
 ```
 
 默认写入 `onsite-environment.json`。对照发行包 `SHA256SUMS.txt` 核对 EXE。快照记录 Windows 版本、当前会话、活动显示器的原点和物理像素尺寸、系统报告的缩放比例及其折算 DPI（96 × 缩放倍率）、对应 EXE 是否运行和当前用户的 Run 值是否指向它。`leftOfPrimaryMixedDpi` 为 `true` 才表示有左侧副屏与主屏的缩放比例不同。`null` 表示观测不足。每次重试使用新的输出目录，已有同名记录会保留。
@@ -15,7 +15,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps
 ## 热键、取消、跨屏和 Codex
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\ImgLabel.exe -OutputDirectory .\evidence\onsite-results -Guide
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\tuzhu.exe -OutputDirectory .\evidence\onsite-results -Guide
 ```
 
 按提示手动启动 EXE、使用实体键盘和鼠标，并将 Windows 设置中的显示器排列和缩放与快照核对。使用合成或空白测试页，跨屏时让两侧页面带有易识别的边界以便检查拼接。有已知像素尺寸的测试选区时，将其与脚本报告的图像尺寸核对。按 `P` 记录完成且符合预期，按 `F` 记录完成但不符合，按回车跳过。准备提示处按回车开始采样，输入 `S` 跳过。
@@ -29,7 +29,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps
 在固定路径手动启动发行版，使用托盘「登录时自动启动」切换设置。启用时先采环境快照，预期 `currentUserRun` 为 `MatchesExe`。正常注销并重新登录，等待启动项处理完毕，直接运行以下命令并回答提示。
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\ImgLabel.exe -OutputDirectory .\evidence\onsite-results -LoginCheck Enabled
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\onsite\verify.ps1 -Exe .\dist\tuzhu.exe -OutputDirectory .\evidence\onsite-results -LoginCheck Enabled
 ```
 
 完成启用场景后，通过托盘关闭自启动并复采环境快照，预期 Run 值为 `Missing`。再次正常注销并登录，在手动启动图注前用 `-LoginCheck Disabled` 复跑。使用新的输出目录存放复采的环境快照。

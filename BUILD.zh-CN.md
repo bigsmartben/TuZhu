@@ -12,7 +12,7 @@
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 -Test
 ```
 
-脚本使用 MSVC 静态运行库（`/MT`）构建 x64 Release 版，运行 CTest 测试，再把程序复制到 `dist/ImgLabel.exe`。脚本会输出文件大小和 SHA-256 摘要。只构建程序时可省略 `-Test`。中间文件写入 `build/`。
+脚本使用 MSVC 静态运行库（`/MT`）构建 x64 Release 版，运行 CTest 测试，再把程序复制到 `dist/tuzhu.exe`。脚本会输出文件大小和 SHA-256 摘要。只构建程序时可省略 `-Test`。中间文件写入 `build/`。
 
 已有构建目录且 `cmake` 和 `ctest` 都在 `PATH` 中时，可运行以下命令重新测试。
 
@@ -32,7 +32,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.
 
 | `dist/` 中的文件 | 内容 |
 | --- | --- |
-| `ImgLabel.exe` | 免安装 Windows x64 程序 |
+| `tuzhu.exe` | 免安装 Windows x64 程序 |
 | `ImgLabel-source.zip` | 源码、构建脚本、测试、公开文档（含 `PRIVACY.md`）和配图 |
 | `TuZhu-1.1.0-win-x64.zip` | 程序、源码 ZIP、公开文档（含 `PRIVACY.md`）、配图和包内文件校验清单 |
 | `SHA256SUMS.txt` | 三个下载文件的 SHA-256 摘要 |

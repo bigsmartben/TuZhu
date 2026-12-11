@@ -24,6 +24,7 @@ target_link_libraries(imglabel_core PUBLIC
     uuid gdi32 user32)
 
 add_executable(ImgLabel WIN32 src/main.cpp src/app.rc)
+set_target_properties(ImgLabel PROPERTIES OUTPUT_NAME tuzhu)
 target_link_libraries(ImgLabel PRIVATE imglabel_core)
 target_link_options(ImgLabel PRIVATE $<$<CXX_COMPILER_ID:MSVC>:/MANIFEST:NO>)
 install(TARGETS ImgLabel RUNTIME DESTINATION .)

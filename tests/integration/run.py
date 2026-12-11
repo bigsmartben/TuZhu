@@ -203,11 +203,13 @@ class Suite:
         self.app.tool(overlay, Action.DESIGN)
         for count, box in enumerate(DESIGN_BOXES, 1):
             self.box(overlay, box, count)
-            check(not self.app.edit(overlay), "设计不符框选时强制打开了说明输入框")
+            check(self.app.edit(overlay), "框选设计不符后未打开备注输入框")
+            if count == 2:
+                self.app.input_note(overlay, "调整间距", commit=False)
         pixels, _, _ = self.finish(overlay, "02-design")
         for box in DESIGN_BOXES:
             self.outline(pixels, box)
-        return "连续框选两处，框数 0→1→2，无编辑控件，成图显示两处不同编号的设计不符"
+        return "连续框选两处设计不符，第一处备注留空，第二处填写备注后完成截图"
 
     def references(self, *, stable_positions=True):
         overlay = self.select()
@@ -492,7 +494,7 @@ class Suite:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--exe", type=Path, default=ROOT / "dist" / "ImgLabel.exe")
+    parser.add_argument("--exe", type=Path, default=ROOT / "dist" / "tuzhu.exe")
     parser.add_argument("--evidence", type=Path, help="Write evidence as integration-* files in this directory")
     parser.add_argument("--hotkey", choices=("X", "F10", "F11"), default="X",
                         help="Use an alternate Ctrl+Alt shortcut if the system already owns Ctrl+Alt+X")

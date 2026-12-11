@@ -40,7 +40,7 @@ if ($Test) {
 & $cmake --install $buildDirectory --config Release --prefix $distDirectory
 if ($LASTEXITCODE -ne 0) { throw 'Release artifact staging failed.' }
 
-$artifact = Get-Item -LiteralPath (Join-Path $distDirectory 'ImgLabel.exe')
+$artifact = Get-Item -LiteralPath (Join-Path $distDirectory 'tuzhu.exe')
 $hash = Get-FileHash -LiteralPath $artifact.FullName -Algorithm SHA256
 Write-Output "Path   $($artifact.FullName)"
 Write-Output "Bytes  $($artifact.Length)"

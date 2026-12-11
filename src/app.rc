@@ -19,8 +19,8 @@ BEGIN
         BEGIN
             VALUE "FileDescription", "图注\0"
             VALUE "FileVersion", "1.1.0.0\0"
-            VALUE "InternalName", "ImgLabel\0"
-            VALUE "OriginalFilename", "ImgLabel.exe\0"
+            VALUE "InternalName", "tuzhu\0"
+            VALUE "OriginalFilename", "tuzhu.exe\0"
             VALUE "ProductName", "图注\0"
             VALUE "ProductVersion", "1.1.0.0\0"
         END
@@ -28,8 +28,8 @@ BEGIN
         BEGIN
             VALUE "FileDescription", "TuZhu\0"
             VALUE "FileVersion", "1.1.0.0\0"
-            VALUE "InternalName", "ImgLabel\0"
-            VALUE "OriginalFilename", "ImgLabel.exe\0"
+            VALUE "InternalName", "tuzhu\0"
+            VALUE "OriginalFilename", "tuzhu.exe\0"
             VALUE "ProductName", "TuZhu\0"
             VALUE "ProductVersion", "1.1.0.0\0"
         END
