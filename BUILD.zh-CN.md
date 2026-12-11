@@ -34,7 +34,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.
 | --- | --- |
 | `tuzhu.exe` | 免安装 Windows x64 程序 |
 | `ImgLabel-source.zip` | 源码、构建脚本、测试、公开文档（含 `PRIVACY.md`）和配图 |
-| `TuZhu-1.1.0-win-x64.zip` | 程序、源码 ZIP、公开文档（含 `PRIVACY.md`）、配图和包内文件校验清单 |
+| `TuZhu-1.2.0-win-x64.zip` | 程序、源码 ZIP、公开文档（含 `PRIVACY.md`）、配图和包内文件校验清单 |
 | `SHA256SUMS.txt` | 三个下载文件的 SHA-256 摘要 |
 
 使用 `Get-FileHash -Algorithm SHA256` 计算下载文件的摘要，再与 `SHA256SUMS.txt` 中对应的行比对。解压 Windows ZIP 后，可使用包内的校验清单核对其中的文件。要从源码 ZIP 重新构建，请将它解压到空目录，再运行上面的构建命令。

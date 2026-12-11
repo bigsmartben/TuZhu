@@ -1,5 +1,15 @@
 # Release notes · 更新日志
 
+## [1.2.0](https://github.com/bigsmartben/TuZhu/releases/tag/v1.2.0) · 2026-12-11
+
+- Windows opens an optional note field when you mark a design mismatch. Leave it blank or add context to the exported annotation.
+- The portable Windows executable is now named `tuzhu.exe`.
+- The source package includes the experimental macOS 14+ app, with build instructions for Apple silicon and Intel.
+
+- Windows 框选「设计不符」后可填写备注，留空也能继续标注或完成截图。
+- Windows 免安装程序更名为 `tuzhu.exe`。
+- 源码包包含 macOS 14+ 实验版及构建说明，支持 Apple 芯片和 Intel。
+
 ## [1.1.0](https://github.com/bigsmartben/TuZhu/releases/tag/v1.1.0) · 2026-12-11
 
 - Choose English or Simplified Chinese for the interface and the labels on your screenshots independently. Both preferences survive a restart. User notes are preserved verbatim.

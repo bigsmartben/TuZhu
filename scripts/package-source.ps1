@@ -8,6 +8,7 @@ $directoryExtensions = [ordered]@{
     src = @('.cpp', '.h', '.ico', '.manifest', '.rc')
     tests = @('.cpp', '.h', '.md', '.ps1', '.py')
     scripts = @('.ps1', '.py')
+    macos = @('.md', '.mm', '.inc', '.plist', '.sh')
 }
 
 $files = Get-PublicFiles -ProjectRoot $projectRoot

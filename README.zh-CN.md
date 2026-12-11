@@ -8,7 +8,7 @@
 
 [构建和使用 macOS 14+ 实验版](macos/README.md) · 支持 Apple 芯片和 Intel
 
-[![Release 1.1.0](https://img.shields.io/badge/release-v1.1.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.1.0)
+[![Release 1.2.0](https://img.shields.io/badge/release-v1.2.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.2.0)
 [![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/latest)
 [![发布附件总下载次数](https://img.shields.io/github/downloads/bigsmartben/TuZhu/total?label=%E5%8F%91%E5%B8%83%E9%99%84%E4%BB%B6%E4%B8%8B%E8%BD%BD)](https://github.com/bigsmartben/TuZhu/releases)
 [![Windows build](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml)

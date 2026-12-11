@@ -34,7 +34,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.
 | --- | --- |
 | `tuzhu.exe` | Portable Windows x64 app |
 | `ImgLabel-source.zip` | Source, build scripts, tests, public documentation including `PRIVACY.md`, and images |
-| `TuZhu-1.1.0-win-x64.zip` | Executable, source ZIP, public documentation including `PRIVACY.md`, images, and checksums for the included files |
+| `TuZhu-1.2.0-win-x64.zip` | Executable, source ZIP, public documentation including `PRIVACY.md`, images, and checksums for the included files |
 | `SHA256SUMS.txt` | SHA-256 digests of the three downloads |
 
 Check a download's digest with `Get-FileHash -Algorithm SHA256` and compare it with the matching line in `SHA256SUMS.txt`. After extracting the Windows ZIP, use the checksum file included in the ZIP to check individual files. To rebuild from the source ZIP, extract it to an empty directory and run the build command above.
