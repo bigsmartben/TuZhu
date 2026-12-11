@@ -2,7 +2,7 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$OutputPath,
     [string]$CoreLibrary = 'build/Release/imglabel_core.lib',
-    [string]$ReleaseExe = 'dist/ImgLabel.exe'
+    [string]$ReleaseExe = 'dist/tuzhu.exe'
 )
 
 $ErrorActionPreference = 'Stop'

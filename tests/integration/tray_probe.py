@@ -206,7 +206,7 @@ def exercise(report, exe, desktop, desktop_path, profile, vk, initial):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--exe", type=Path, default=ROOT / "dist" / "ImgLabel.exe")
+    parser.add_argument("--exe", type=Path, default=ROOT / "dist" / "tuzhu.exe")
     parser.add_argument("--evidence", type=Path, default=ROOT / "evidence" / "tray.json")
     args = parser.parse_args()
     exe = args.exe.resolve(strict=True)

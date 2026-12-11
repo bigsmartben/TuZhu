@@ -12,7 +12,7 @@ Run this command from the repository root or the root of the extracted source ZI
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1 -Test
 ```
 
-The script builds an x64 Release executable with the static MSVC runtime (`/MT`), runs the CTest suite, and copies the executable to `dist/ImgLabel.exe`. It prints the file size and SHA-256 digest. Omit `-Test` if you only need the executable. Build intermediates are written to `build/`.
+The script builds an x64 Release executable with the static MSVC runtime (`/MT`), runs the CTest suite, and copies the executable to `dist/tuzhu.exe`. It prints the file size and SHA-256 digest. Omit `-Test` if you only need the executable. Build intermediates are written to `build/`.
 
 To rerun CTest in an existing build with `cmake` and `ctest` on `PATH`, run the following commands.
 
@@ -32,7 +32,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.
 
 | File in `dist/` | Contents |
 | --- | --- |
-| `ImgLabel.exe` | Portable Windows x64 app |
+| `tuzhu.exe` | Portable Windows x64 app |
 | `ImgLabel-source.zip` | Source, build scripts, tests, public documentation including `PRIVACY.md`, and images |
 | `TuZhu-1.1.0-win-x64.zip` | Executable, source ZIP, public documentation including `PRIVACY.md`, images, and checksums for the included files |
 | `SHA256SUMS.txt` | SHA-256 digests of the three downloads |

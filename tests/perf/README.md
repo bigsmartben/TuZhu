@@ -4,8 +4,8 @@
 
 ~~~powershell
 New-Item -ItemType Directory -Force -Path evidence
-python -B tests/perf/measure_idle.py dist/ImgLabel.exe evidence/perf-idle.json
-python -B tests/perf/measure_cycles.py dist/ImgLabel.exe evidence/perf-cycles.json
+python -B tests/perf/measure_idle.py dist/tuzhu.exe evidence/perf-idle.json
+python -B tests/perf/measure_cycles.py dist/tuzhu.exe evidence/perf-cycles.json
 ./tests/perf/measure_gdi.ps1 -OutputPath evidence/perf-gdi.json
 ~~~
 

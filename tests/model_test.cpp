@@ -47,8 +47,12 @@ void resolvesUiAndAnnotationLanguagesIndependently() {
 void acceptsDesignWithoutNotes() {
     Model model({100, 80});
     assert(model.tool() == Tool::Design);
-    assert(model.addBox({20, 20, 5, 5}).accepted);
-    assert(model.addBox({-9, 70, 110, 90}).accepted);
+    const auto first = model.addBox({20, 20, 5, 5});
+    assert(first.accepted && first.editIndex == 0 && model.canFinish());
+    const auto second = model.addBox({-9, 70, 110, 90});
+    assert(second.accepted && second.editIndex == 1);
+    assert(model.editNote(*second.editIndex, L"调整间距"));
+    assert(model.noteFor(*second.editIndex) == L"调整间距");
     assert(!model.addBox({100, 20, 130, 40}).accepted);
     const auto& annotations = model.annotations();
     assert(annotations.size() == 2);

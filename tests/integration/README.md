@@ -1,6 +1,6 @@
 # Windows Release 集成复跑
 
-从仓库根目录运行。需要 Windows 10/11、Python 3.10 或更高版本，以及已构建的 `dist/ImgLabel.exe`。脚本使用 Python 标准库和 Win32 API，运行报告记录实际系统版本和显示环境。
+从仓库根目录运行。需要 Windows 10/11、Python 3.10 或更高版本，以及已构建的 `dist/tuzhu.exe`。脚本使用 Python 标准库和 Win32 API，运行报告记录实际系统版本和显示环境。
 
 ```powershell
 python -B -X utf8 tests/integration/run.py

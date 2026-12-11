@@ -107,7 +107,8 @@ AddBoxResult Model::addBox(Rect box) {
         }
     }
 
-    return {true, blankAdd ? std::optional<std::size_t>{index} : std::nullopt};
+    const bool openNoteEditor = role == Role::Design || blankAdd;
+    return {true, openNoteEditor ? std::optional<std::size_t>{index} : std::nullopt};
 }
 
 bool Model::sharesNote(std::size_t index) const {

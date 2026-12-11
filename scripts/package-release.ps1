@@ -11,7 +11,7 @@ $archivePath = Join-Path $distDirectory $archiveName
 $checksumPath = Join-Path $distDirectory 'SHA256SUMS.txt'
 
 $downloads = [ordered]@{}
-foreach ($name in @('ImgLabel.exe', 'ImgLabel-source.zip')) {
+foreach ($name in @('tuzhu.exe', 'ImgLabel-source.zip')) {
     $downloads[$name] = Get-Item -LiteralPath (Join-Path $distDirectory $name)
 }
 $files = Get-PublicFiles -ProjectRoot $projectRoot
