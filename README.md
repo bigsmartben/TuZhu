@@ -8,7 +8,7 @@ English · [简体中文](README.zh-CN.md)
 
 [Build and use the experimental macOS 14+ app](macos/README.md) · Apple silicon and Intel
 
-[![Release 1.1.0](https://img.shields.io/badge/release-v1.1.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.1.0)
+[![Release 1.2.0](https://img.shields.io/badge/release-v1.2.0-1769bf)](https://github.com/bigsmartben/TuZhu/releases/tag/v1.2.0)
 [![Download Windows x64](https://img.shields.io/badge/download-Windows_x64-087c72)](https://github.com/bigsmartben/TuZhu/releases/latest)
 [![Total release asset downloads](https://img.shields.io/github/downloads/bigsmartben/TuZhu/total?label=release%20asset%20downloads)](https://github.com/bigsmartben/TuZhu/releases)
 [![Windows build](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml/badge.svg?branch=main)](https://github.com/bigsmartben/TuZhu/actions/workflows/windows.yml)

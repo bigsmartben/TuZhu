@@ -6,7 +6,7 @@ Run from the repository root in a logged-in desktop session.
 需要 macOS 14 或更高版本，以及包含 macOS 14 或更新版 SDK 的 Xcode 命令行工具。在 Mac 桌面登录后，从仓库根目录执行以下命令。
 
 ```sh
-./macos/build.sh --test
+bash macos/build.sh --test
 open build/TuZhu.app
 ```
 
